@@ -1,0 +1,8 @@
+pandas==2.2.2
+numpy==1.26.4
+streamlit==1.36.0
+python-dotenv==1.0.1
+google-generativeai==0.7.2
+Faker==25.9.1
+fastapi==0.115.0
+uvicorn==0.30.5

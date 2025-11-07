@@ -1,0 +1,6 @@
+Name,Email,Company,Industry,Role,Company_Size,Message,Budget_Hint
+Alex Carter,alex.carter@example.com,CloudVision,saas,CTO,320,"We have an urgent migration for 100+ users next month; budget approved.",High
+Priya Shah,priya.shah@example.com,FinEdge,fintech,VP Engineering,180,"Exploring options for enterprise rollout; timeline flexible; funded initiative.",Medium
+Miguel Santos,m.santos@example.com,HealthPrime,healthcare,IT Manager,90,"Looking to evaluate tools; no strict deadline; small pilot first.",Low
+Jenna Lee,jenna.lee@example.com,ShopNova,retail,Product Manager,240,"Scaling to 250+ users asap; budget discussions ongoing.",Unknown
+Sarah Kim,sarah.kim@example.com,Edutech Labs,education,Founder,130,"Planning migration next month; budgeted for Q4; 100+ users expected.",High
